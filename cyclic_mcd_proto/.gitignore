@@ -29,7 +29,7 @@ __pycache__/
 .mypy_cache/
 
 #logs 
-*.logs
+*.log
 
 # Optional local exports
 github_export/
