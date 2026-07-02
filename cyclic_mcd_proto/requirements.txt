@@ -1,0 +1,10 @@
+# Minimal runtime dependencies for the cyclic MCD prototype.
+# Install these inside the mcd_v2 environment (or equivalent).
+
+numpy
+networkx
+gymnasium
+stable-baselines3
+sb3-contrib
+torch
+

@@ -1,0 +1,35 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Experiment/runtime outputs
+experiments/internal_ablations_10node/*
+!experiments/internal_ablations_10node/.gitkeep
+experiments/sota_10node/*
+!experiments/sota_10node/.gitkeep
+experiments/archive_pre_intervention_bonus_2026_04_27/
+experiments/**/tensorboard/
+experiments/**/learning_curve/
+experiments/**/metrics/
+experiments/**/*.log
+experiments/**/*.json
+experiments/**/*.npz
+experiments/**/*.zip
+experiments/**/git_sha.txt
+
+# TensorBoard / generated outputs
+**/tensorboard/
+**/events.out.tfevents.*
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+#logs 
+*.logs
+
+# Optional local exports
+github_export/
